@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.footer{
+    height: 500px;
+    background-color: rgb(206, 187, 14);
+}
+.alldiv{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+    list-style: none;
+    padding-top: 20px;
+    padding-top: 100px;
+}
+.div1 h1{
+    margin-bottom: 20px;
+}
+.div2 h1{
+    margin-bottom: 20px;
+    margin-right: 30px;
+}
+.div3 h1{
+    margin-bottom: 20px;
+     margin-right: 30px;
+}
+
+.div1 u{
+    margin-top: 800px;
+}
+.div2 u{
+     margin-top: 800px;
+}
+.aldiv{
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}

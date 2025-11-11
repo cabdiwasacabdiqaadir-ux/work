@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.get{
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    background-color: blue;
+    color: aliceblue;
+}
+.get p{
+    margin-top: 20px;
+}
+.get h1{
+    padding-top: 40px;
+}
+.get button{
+    width: 120px;
+    height: 50px;
+    background-color: rgb(59, 204, 11);
+    border: none;
+    margin-top: 20px;
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 20px;
+}
+.get button:hover{
+    background-color: rgb(74, 44, 17);
+    color: wheat;
+} 
+.footer{
+    height: 300px;
+    background-color: black;
+    color: aliceblue;
+    margin-top: 25px;
+}
+.alldiv{
+    display: flex;
+    justify-content: space-around;
+     padding-top: 30px;
+}
+.div1{
+     
+}
+ul{
+    list-style: none;
+}
+.div4 input{
+    background-color: black;
+    color: aliceblue;
+    width: 200px;
+    height: 20px;
+    margin-top: 30px;
+}
+.right1{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+.right1 h1{
+    padding-left: 50px;
+}
+.icons{
+    margin-right: 80px;
+    font-size: 30px;
+}

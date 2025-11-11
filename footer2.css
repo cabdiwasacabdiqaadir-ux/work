@@ -1,0 +1,15 @@
+.footer{
+    background-color: aqua;
+}
+.top{
+    display: flex;
+    justify-content: space-around;
+}
+.one ul{
+    list-style: none;
+
+}
+
+.why ul{
+    list-style: none;
+}
